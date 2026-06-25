@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#C9A24B"/>
+  <circle cx="200" cy="100" r="40" fill="#222"/>
+  <rect x="185" y="135" width="30" height="50" fill="#222"/>
+  <text x="200" y="215" font-family="Arial" font-size="20" fill="#222" text-anchor="middle">Coupe</text>
+</svg>

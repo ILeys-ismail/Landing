@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#222"/>
+  <circle cx="200" cy="90" r="35" fill="#C9A24B"/>
+  <path d="M170 110 Q200 160 230 110 L225 130 Q200 150 175 130 Z" fill="#C9A24B"/>
+  <text x="200" y="215" font-family="Arial" font-size="20" fill="#C9A24B" text-anchor="middle">Barbe</text>
+</svg>
